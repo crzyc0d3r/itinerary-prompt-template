@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="802" viewBox="0 0 960 802" role="img" aria-labelledby="title description">
+  <title id="title">From flight details to a local prompt</title>
+  <desc id="description">Choose either inline text with --details or a UTF-8 file with --input. If the text is empty or all whitespace, the command reports an error and exits. Run it again with flight details. Otherwise the script inserts the original text into a fixed prompt and prints it locally without calling a model.</desc>
+  <defs>
+    <style>
+      text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; text-anchor: middle; }
+      .heading { font-size: 29px; font-weight: 700; letter-spacing: -.6px; }
+      .label { font-size: 24px; font-weight: 650; letter-spacing: -.3px; }
+      .detail { font-size: 20px; font-weight: 400; fill: #c0cfe2; }
+      .route { font-size: 19px; font-weight: 600; }
+      .ink { fill: #f1f5fc; }
+      .teal { fill: #57e0cb; }
+      .blue { fill: #8eb5ff; }
+      .orange { fill: #ffad79; }
+      .reverse { fill: #10213a; }
+      .terminal { fill: #dae8fa; }
+      .line { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .feedback { fill: none; stroke: #ffad79; stroke-dasharray: 8 8; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="958" height="800" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+
+  <!-- Exactly one input source. -->
+  <path class="line" stroke-width="3" stroke="#57e0cb" d="M444 81v6q0 17-17 17H270q-20 0-20 20v5"/>
+  <path class="teal" d="M243 125h14l-7 12Z"/>
+  <path class="line" stroke-width="3" stroke="#8eb5ff" d="M516 81v6q0 17 17 17h157q20 0 20 20v5"/>
+  <path class="blue" d="M703 125h14l-7 12Z"/>
+  <rect x="324" y="24" width="312" height="60" rx="30" class="terminal"/>
+  <path d="M348 52l13-1 10-15h5l-5 15h12q8 3 0 6h-12l5 15h-5l-10-15-13-1-4 5h-3l2-7-2-7h3Z" fill="#078b82"/>
+  <text class="label reverse" x="502" y="62">Choose one input</text>
+
+  <!-- Inline text illustrated by a shell with a flight path. -->
+  <text class="heading teal" x="250" y="166">Inline text</text>
+  <text class="detail" x="250" y="194">Type the itinerary in the terminal.</text>
+  <g transform="translate(93 215)">
+    <rect width="314" height="122" rx="13" fill="#132e36" stroke="#347d74" stroke-width="2"/>
+    <path d="M0 28h314" stroke="#347d74" stroke-width="1.5"/>
+    <g fill="#57e0cb">
+      <circle cx="18" cy="14" r="4"/><circle cx="32" cy="14" r="4" opacity=".65"/><circle cx="46" cy="14" r="4" opacity=".4"/>
+    </g>
+    <path class="line" stroke-width="3" stroke="#57e0cb" d="M20 48l8 7-8 7m16 0h12"/>
+    <text x="93" y="62" class="route ink">ZX123</text>
+    <path d="M62 82q104-29 190 0" fill="none" stroke="#57e0cb" stroke-width="2.5" stroke-dasharray="5 5"/>
+    <circle cx="62" cy="82" r="5" fill="#57e0cb"/><circle cx="252" cy="82" r="5" fill="#57e0cb"/>
+    <text class="route ink" x="62" y="109">Chicago</text>
+    <text class="route ink" x="252" y="109">Boston</text>
+  </g>
+
+  <!-- The file path is read locally. -->
+  <text class="heading blue" x="710" y="166">Local file</text>
+  <text class="detail" x="710" y="194">Read a saved UTF-8 itinerary.</text>
+  <g transform="translate(570 214)">
+    <path d="M0 43q0-9 9-9h85l15 13h150q9 0 9 9v33l-12 25H0Z" fill="#203b61" stroke="#5378ab" stroke-width="2"/>
+    <path d="M90 4h117l28 28v76H90Z" fill="#1a3052" stroke="#8eb5ff" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M207 5v27h27" fill="#274783" stroke="#8eb5ff" stroke-width="2.4"/>
+    <path d="M107 23h42m-42 14h26m9 0h45m-80 14h60m10 0h30" stroke="#8eb5ff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1 111l16-37q3-7 12-7h238q14 0 9 13l-14 35q-3 7-12 7H12q-13 0-11-11Z" fill="#243e68" stroke="#8eb5ff" stroke-width="2.4"/>
+    <text class="route ink" x="140" y="101">itinerary.txt</text>
+  </g>
+
+  <rect x="64" y="356" width="372" height="70" rx="14" fill="#103633" stroke="#347d74" stroke-width="1.5"/>
+  <text class="label ink" x="250" y="386">--details</text>
+  <text class="detail" x="250" y="412">Pass the text in quotes</text>
+  <rect x="524" y="356" width="372" height="70" rx="14" fill="#192e50" stroke="#466a9d" stroke-width="1.5"/>
+  <text class="label ink" x="710" y="386">--input</text>
+  <text class="detail" x="710" y="412">Pass the file path</text>
+
+  <path class="line" stroke-width="3" stroke="#57e0cb" d="M150 426v49q0 21 21 21h114"/>
+  <path class="teal" d="M282 489v14l12-7Z"/>
+  <path class="line" stroke-width="3" stroke="#8eb5ff" d="M810 426v49q0 21-21 21H675"/>
+  <path class="blue" d="M678 489v14l-12-7Z"/>
+  <rect x="298" y="460" width="364" height="72" rx="16" fill="#203249" stroke="#849db9" stroke-width="2"/>
+  <text x="480" y="504" class="label ink">Any nonblank text?</text>
+  <path class="feedback" d="M414 533v4q0 19-19 19H270q-20 0-20 20v3"/>
+  <path class="orange" d="M243 575h14l-7 12Z"/>
+  <path class="line" stroke-width="3" stroke="#c1d4ea" d="M546 533v4q0 19 19 19h125q20 0 20 20v3"/>
+  <path fill="#c1d4ea" d="M703 575h14l-7 12Z"/>
+
+  <text class="heading orange" x="250" y="620">Empty input</text>
+  <text class="detail" x="250" y="652">The command reports an error</text>
+  <text class="detail" x="250" y="678">and exits without a prompt.</text>
+  <g stroke="#ffad79" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M232 723l14-25q4-7 8 0l14 25q4 7-4 7h-28q-8 0-4-7Z" fill="#3c2d29"/>
+    <path d="M250 706v10m0 6v1"/>
+  </g>
+  <text class="route orange" x="250" y="763">Run again with flight details</text>
+  <path class="feedback" d="M104 756H52q-22 0-22-22V76q0-22 22-22h259"/>
+  <path class="orange" d="M308 47v14l12-7Z"/>
+
+  <text class="heading ink" x="710" y="620">Fill the template</text>
+  <text class="detail" x="710" y="652">Insert the original text after</text>
+  <text class="detail" x="710" y="678">the fixed summary instructions.</text>
+  <g class="line" stroke-width="3">
+    <path stroke="#57e0cb" d="M600 701h92q18 0 18 14"/>
+    <path stroke="#8eb5ff" d="M820 701h-92q-18 0-18 14"/>
+    <path stroke="#c1d4ea" d="M710 715v12"/>
+  </g>
+  <circle cx="710" cy="715" r="6" fill="#c1d4ea"/>
+  <path fill="#c1d4ea" d="M703 724h14l-7 12Z"/>
+  <rect class="terminal" x="518" y="740" width="384" height="46" rx="23"/>
+  <path class="line" stroke-width="3" stroke="#10213a" d="M553 756l8 7-8 7m16 0h10"/>
+  <text class="label reverse" x="733" y="771">Print prompt locally</text>
+</svg>
