@@ -4,6 +4,8 @@ Create a prompt for summarizing a flight itinerary. The script inserts
 your text into a fixed template and prints the resulting prompt locally.
 It makes no model call, sends no data and books no travel.
 
+![Inline text or a UTF-8 file supplies the flight details. The script rejects blank input and prints the completed prompt locally.](docs/architecture.svg)
+
 ## Run
 
 Requires Python 3.10 or newer and no external packages.
